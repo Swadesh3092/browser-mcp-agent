@@ -1,0 +1,15 @@
+mcp:
+  servers:
+    playwright:
+      command: cmd.exe
+      args:
+        - /c
+        - npx
+        - "-y"
+        - "@playwright/mcp@latest"
+
+openai:
+  # Send requests to the Ollama server on this computer.
+  base_url: "http://localhost:11434/v1"
+  # Select the local model we already tested.
+  default_model: "llama3.2"
